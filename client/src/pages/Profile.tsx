@@ -1,12 +1,18 @@
 
 import { useEffect, useState } from "react";
-import { useNavigate, Link } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import "../styles/profile.css";
 
 interface User {
   id: string;
   name: string;
   email: string;
+}
+
+interface FavoriteDestination {
+  id: number;
+  city: string;
+  state: string;
 }
 
 function Profile() {
@@ -18,6 +24,7 @@ function Profile() {
   const [editing, setEditing] = useState(false);
   const [message, setMessage] = useState("");
   const [loading, setLoading] = useState(true);
+  const [favorites, setFavorites] = useState<FavoriteDestination[]>([]);
 
   const token =
     localStorage.getItem("token") || sessionStorage.getItem("token");
@@ -48,6 +55,20 @@ function Profile() {
         setUser(data.user);
         setName(data.user.name);
         setEmail(data.user.email);
+
+        const favoritesResponse = await fetch(
+          "http://localhost:5000/api/users/favorites",
+          {
+            headers: {
+              Authorization: `Bearer ${token}`,
+            },
+          }
+        );
+
+        if (favoritesResponse.ok) {
+          const favoritesData = await favoritesResponse.json();
+          setFavorites(favoritesData.destinations);
+        }
       } catch {
         localStorage.removeItem("token");
         sessionStorage.removeItem("token");
@@ -95,11 +116,6 @@ function Profile() {
     }
   }
 
-  function handleLogout() {
-    localStorage.removeItem("token");
-    sessionStorage.removeItem("token");
-    navigate("/");
-  }
 
   if (loading) {
     return <main className="profile-page">Loading your profile...</main>;
@@ -111,15 +127,6 @@ function Profile() {
 
   return (
     <main className="profile-page">
-      <header className="profile-navbar">
-        <Link className="login-logo" to="/">
-          globetrotter<span>.</span>
-        </Link>
-
-        <button className="logout-button" onClick={handleLogout}>
-          Log Out
-        </button>
-      </header>
 
       <section className="profile-card">
         <p className="profile-eyebrow">YOUR ACCOUNT</p>
@@ -181,6 +188,21 @@ function Profile() {
           </form>
 
           {message && <p role="status">{message}</p>}
+        </div>
+
+        <div className="profile-details">
+          <h2>Your Matches</h2>
+          {favorites.length === 0 ? (
+            <p>You haven't liked any destinations yet. Click Discover and get matching!</p>
+          ) : (
+            <ul>
+              {favorites.map((destination) => (
+                <li key={destination.id}>
+                  {destination.city}, {destination.state}
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
 
         <p className="profile-footer">
