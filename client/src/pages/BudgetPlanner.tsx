@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import type { FormEvent } from "react";
 import "./planner.css";
+import "../styles/budget.css";
 
 type Expense = {
   id: number;
