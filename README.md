@@ -2,7 +2,7 @@
 
 # Members
 Project Manager: Diamond Lewis ([dlew137])\
-Communications Lead: Reagan Mangram ([GitHub Name])\
+Communications Lead: Reagan Mangram r3aman
 Git Master: Jermiah Holmes (Jerry0555)\
 Design Lead: Chastity Hampton ([GitHub Name])\
 Quality Assurance Tester: Daylen Doucet (d-douc)
