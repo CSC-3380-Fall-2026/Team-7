@@ -526,11 +526,11 @@
 }
 
 .remove-activity-button {
-  background: #a33b32;
-  color: red;
+  background: #c85c54;
+  color: #fff4f2;
 }
 .remove-activity-button:hover {
-  background: #842b24;
+  background: #d56a62;
 }
 
 /* ========================================

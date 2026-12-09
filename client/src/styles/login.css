@@ -24,6 +24,14 @@
   font-weight: 800;
   letter-spacing: -1px;
   text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.login-logo img {
+  width: 60px;
+  height: auto;
 }
 
 .login-logo span {

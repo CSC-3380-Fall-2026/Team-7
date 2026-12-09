@@ -9,6 +9,7 @@
   gap: 24px;
   padding: 24px 8%;
   background: #ffffff;
+  white-space: nowrap;
 }
 
 .logo {
@@ -16,6 +17,15 @@
   font-size: 25px;
   font-weight: 800;
   letter-spacing: -1px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo img {
+  width: 60px;
+  height: auto;
+  display: block;
 }
 
 .logo span,

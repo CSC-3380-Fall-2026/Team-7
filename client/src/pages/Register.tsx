@@ -50,7 +50,7 @@ function Register() {
     <main className="login-page">
       <section className="login-card">
         <Link className="login-logo" to="/">
-          globetrotter<span>.</span>
+          Globetrotter<span>.</span>
         </Link>
 
         <div className="login-heading">

@@ -14,7 +14,8 @@ function Navigation(){
     return(
         <header className="profile-navbar">
         <Link className="login-logo" to="/">
-          globetrotter<span>.</span>
+        <img src="/globetrotter-background.jpg" alt="" />
+          Globetrotter<span>.</span>
         </Link>
 
         <nav className="profile-nav-links">
