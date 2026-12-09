@@ -243,7 +243,7 @@ function Discover(){
                 </div>
                 <div className="discover-actions">
                     <button type="button" className="discover-pass" onClick={Skip}>X Pass</button>
-                    <button type="button" className="discover-like" onClick={Like}> ♥ Like</button>
+                    <button type="button" className="discover-like" onClick={Like}> ❤︎ Like</button>
                 </div>
             </section>
             <p className="discover-progress">{likedDestinations.length} liked .{" "} {skipDestinations.length} passed</p>
