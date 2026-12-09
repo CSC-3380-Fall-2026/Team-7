@@ -63,7 +63,7 @@
 .hero {
   padding: 95px 20px 85px;
   text-align: center;
-  background: #edf2e7;
+  background: linear-gradient(135deg, #edf2e7, #dce8d1);
 }
 
 .eyebrow {
