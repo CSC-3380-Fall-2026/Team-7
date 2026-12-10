@@ -1,15 +1,16 @@
-# Globetrotter : [Team Number 7]
+# Globetrotter : Team 7
 
 # Members
-Project Manager: Diamond Lewis ([dlew137])\
+Project Manager: Diamond Lewis (dlew137)\
 Communications Lead: Reagan Mangram (r3aman)\
-Git Master: Jermiah Holmes (Jerry0555)\
+Git Master: Jeremiah Holmes (Jerry0555)\
 Design Lead: Chastity Hampton (chastiy7)\
-Quality Assurance Tester: Daylen Doucet (d-douc)
+Quality Assurance Tester: Daylen Doucet (d-douc)\
+Quality Assurance Tester: Justin McCright (justinjelani)
 
 # About Our Software
 
-Globetrotter is a travel web app that matches users with vacation destinations based on their preferences. Users swipe through destination cards and save the ones they like, and the app adjusts its suggestions to their choices. It also includes a trip planner and a vacation budget planner that helps further plan the trip.
+Globetrotter is a travel web app that matches users with vacation destinations based on their preferences. Users swipe through destination cards and save the ones they like, and the app adjusts its suggestions to their choices. It also includes a vacation budget planner that helps further plan the trip.
 
 ## Platforms Tested on
 - Linux (Fedora)
@@ -20,7 +21,7 @@ Globetrotter is a travel web app that matches users with vacation destinations b
 # Important Links
 Kanban Board: https://globetrotter1.atlassian.net/?continue=https%3A%2F%2Fglobetrotter1.atlassian.net%2Fwelcome%2Fsoftware%3FprojectId%3D10000&atlOrigin=eyJpIjoiZGQ2MjZiYzFkMzgxNDcwMmI4YzRiODg0MTM3NjBlNzQiLCJwIjoiamlyYS1zb2Z0d2FyZSJ9
 
-Designs: [link]\
+Designs: https://www.figma.com/design/v8geiwCpkoekAwOy9lu720/Globetrotter?node-id=8-2&t=HHg7Czn4b397aH9b-1
 
 Styles Guides:Airbnb JavaScript Style Guide (https://github.com/airbnb/javascript), 
 Airbnb React/JSX Style Guide (https://github.com/airbnb/javascript/tree/master/react), 
