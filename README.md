@@ -19,7 +19,7 @@ Globetrotter is a travel web app that matches users with vacation destinations b
 # Important Links
 Kanban Board: https://globetrotter1.atlassian.net/?continue=https%3A%2F%2Fglobetrotter1.atlassian.net%2Fwelcome%2Fsoftware%3FprojectId%3D10000&atlOrigin=eyJpIjoiZGQ2MjZiYzFkMzgxNDcwMmI4YzRiODg0MTM3NjBlNzQiLCJwIjoiamlyYS1zb2Z0d2FyZSJ9
 
-Designs: [link]\
+Designs: https://www.figma.com/design/v8geiwCpkoekAwOy9lu720/Globetrotter?node-id=8-2&t=HHg7Czn4b397aH9b-1
 
 Styles Guides:Airbnb JavaScript Style Guide (https://github.com/airbnb/javascript), 
 Airbnb React/JSX Style Guide (https://github.com/airbnb/javascript/tree/master/react), 
