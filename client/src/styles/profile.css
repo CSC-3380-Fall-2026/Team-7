@@ -147,3 +147,17 @@
     font-weight: 700;
     border-bottom: 2px solid #82a947;
 }
+
+/* Your Matches section */ 
+.profile-details ul {           /* I used this to make the matches look better instead of the bullet points*/
+  list-style: none;
+  padding: 0;
+}
+
+.profile-details li {
+  padding: 10px;
+  margin-bottom: 8px;
+  border: 1px solid #526358;
+  border-radius: 8px;
+  background: #f4f6f2;
+}
