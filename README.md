@@ -10,7 +10,7 @@ Quality Assurance Tester: Justin McCright (justinjelani)
 
 # About Our Software
 
-Globetrotter is a travel web app that matches users with vacation destinations based on their preferences. Users swipe through destination cards and save the ones they like, and the app adjusts its suggestions to their choices. It also includes a trip planner and a vacation budget planner that helps further plan the trip.
+Globetrotter is a travel web app that matches users with vacation destinations based on their preferences. Users swipe through destination cards and save the ones they like, and the app adjusts its suggestions to their choices. It also includes a vacation budget planner that helps further plan the trip.
 
 ## Platforms Tested on
 - Linux (Fedora)
