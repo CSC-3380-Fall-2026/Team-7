@@ -526,11 +526,11 @@
 }
 
 .remove-activity-button {
-  background: #a33b32;
-  color: red;
+  background: #c85c54;
+  color: #fff4f2;
 }
 .remove-activity-button:hover {
-  background: #842b24;
+  background: #d56a62;
 }
 
 /* ========================================
@@ -932,4 +932,16 @@
   color: #647568;
   font-size: 12px;
   font-weight: 600;
+}
+
+.cancel-activity-button {  /* I added this becasue in the media query it was not showing a button for cancel activity, so I added this to make sure it shows up. */
+  grid-column: 1 / -1;
+    border: none;
+    background: #173f2f;
+    color: white;
+    padding: 12px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-left: 8px;
 }

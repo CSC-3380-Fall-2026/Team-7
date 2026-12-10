@@ -9,7 +9,8 @@ function Home() {
     <div className="home-page">
       <header className="navbar">
         <a className="logo" href="/">
-          globetrotter<span>.</span>
+          <img src="/globetrotter-background.jpg" alt="" />
+          Globetrotter<span>.</span>
         </a>
 
         <nav>
